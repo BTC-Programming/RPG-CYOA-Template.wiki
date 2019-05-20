@@ -1,1 +1,0 @@
-Database Snapshots and Git Branches for code modifications - Joe
